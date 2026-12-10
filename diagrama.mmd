@@ -1,0 +1,20 @@
+classDiagram
+    class Cuenta {
+        +titular: str
+        +saldo: float
+        +depositar(cantidad)
+        +retirar(cantidad)
+    }
+
+    class CuentaAhorros {
+        +interes: float
+        +calcular_interes()
+    }
+
+    class CuentaCorriente {
+        +sobregiro: float
+        +consultar_sobregiro()
+    }
+
+    Cuenta <|-- CuentaAhorros
+    Cuenta <|-- CuentaCorriente

@@ -12,4 +12,4 @@ def metodo_burbuja(lista):
 numeros = [64, 34, 25, 12, 22, 11, 90]
 
 print('Lista original:', numeros)
-print('Lista ordenada:', metodo_burbuja(numeros))
+print('Lista ordenada:', metodo_burbuja(numeros))2

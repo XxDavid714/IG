@@ -1,0 +1,34 @@
+
+classDiagram
+    direction TB
+
+    class Cuenta {
+        +int numero_cuenta
+        +str titular
+        +float saldo
+        +list historial
+        +__init__(numero_cuenta, titular, saldo)
+        +consultar_saldo()
+        +depositar(cantidad)
+        +retirar(cantidad)
+        +ver_historial()
+        +ver_datos()
+        +tipo_cuenta() str
+    }
+
+    class CuentaCorriente {
+        +tipo_cuenta() str
+    }
+
+    class CuentaAhorros {
+        +tipo_cuenta() str
+    }
+
+    class CuentaNomina {
+        +tipo_cuenta() str
+    }
+
+    Cuenta <|-- CuentaCorriente
+    Cuenta <|-- CuentaAhorros
+    Cuenta <|-- CuentaNomina
+  
